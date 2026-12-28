@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#f2f2f7">
+<meta name="theme-color" content="#ffffff">
 <title>طلبات Hala.eco</title>
 <link rel="icon" href="icon.svg">
-<link rel="stylesheet" href="o.css?v=85e55614">
+<link rel="stylesheet" href="o.css?v=101a15e2">
 </head>
 <body>
 <svg hidden><symbol id="mark" viewBox="30 30 1660 880"><path id="markPath" fill="currentColor" fill-rule="evenodd"/></symbol></svg>
@@ -23,34 +23,32 @@
     <button class="main">ادخل</button>
     <div id="demo" hidden></div>
   </form>
-  <div class="shelf" aria-hidden="true"></div>
 </main>
 
 <div id="app" hidden>
-  <header class="side">
+  <header class="top"><div class="in">
     <p class="brand" dir="ltr"><svg aria-hidden="true"><use href="#mark"/></svg>Hala.eco</p>
-    <nav id="tabs" aria-label="مراحل الطلب"></nav>
-    <div class="who"><b id="who"></b><button type="button" id="sound"></button><button type="button" id="staffBtn" hidden>الموظفين</button><button type="button" id="logout">خروج</button></div>
-  </header>
-  <main class="desk">
-    <div class="head">
-      <h1 id="headline"></h1>
-      <p id="today"></p>
+    <nav class="nav" aria-label="الأقسام"><button type="button" id="navOrders" data-t="new">الطلبات</button><button type="button" id="navPick" data-t="pick">التجهيز<b></b></button><button type="button" id="staffBtn" hidden>الموظفين</button></nav>
+    <div class="who"><button type="button" id="sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17V11a6 6 0 0 1 12 0v6l1.500 2h-15zM10 21.500h4"/></svg><span id="soundT"></span></button><b id="who"></b><i id="ava" aria-hidden="true"></i><button type="button" class="line" id="logout">خروج</button></div>
+  </div></header>
+  <main class="in">
+    <div class="head"><div><h1 id="headline"></h1><p id="today"></p></div>
       <label class="sr" for="q">دور على طلب</label>
-      <div class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="q" type="search" placeholder="رقم الطلب، الاسم، أو التلفون"></div>
-      <p class="err" id="netErr" role="alert"></p>
-    </div>
+      <div class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="q" type="search" placeholder="رقم الطلب، الاسم، أو التلفون"></div></div>
+    <p class="err" id="netErr" role="alert"></p>
     <div id="alarm" role="alert" hidden><p id="alarmT"></p><button type="button" id="alarmGo">افتحه</button><button type="button" id="alarmOk">شفته</button></div>
-    <div id="view"></div>
-    <button type="button" class="line" id="more" hidden>شوف الأقدم</button>
+    <nav id="tabs" aria-label="مراحل الطلب"></nav>
+    <div id="bar" hidden></div>
+    <div id="split"><section class="panel" id="left"><div id="view"></div><button type="button" class="line" id="more" hidden>شوف الأقدم</button></section>
+      <aside id="pane"><dialog id="one" aria-label="تفاصيل الطلب"></dialog></aside></div>
   </main>
 </div>
 
-<dialog id="one" aria-label="تفاصيل الطلب"></dialog>
 <dialog id="staff" aria-labelledby="staffT"></dialog>
+<style id="pageSize"></style>
 <div id="slip"></div>
 <div id="toast" role="status" popover="manual"></div>
 
-<script src="o.js?v=2fa0fa63"></script>
+<script src="o.js?v=8ce37003"></script>
 </body>
 </html>
